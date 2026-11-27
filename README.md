@@ -18,7 +18,7 @@ Also used in smaller projects: C++, Java, MySQL, Django, Bootstrap, Angular.
 
 ### Featured projects
 
-- 🐦 **[Yolo-Audio-Segmantation](https://github.com/MatheusOliveiraT/Yolo-Audio-Segmantation)**: my undergraduate research and thesis. 27 experimental approaches to segment bird vocalizations with YOLO, studying the effect of noise reduction and annotation noise. Python, Ultralytics, librosa, scipy.
+- 🐦 **[Yolo-Audio-Segmentation](https://github.com/MatheusOliveiraT/Yolo-Audio-Segmentation)**: my undergraduate research and thesis. 27 experimental approaches to segment bird vocalizations with YOLO, studying the effect of noise reduction and annotation noise. Python, Ultralytics, librosa, scipy.
 - 🧭 **[teste-vocacional-utfpr](https://github.com/MatheusOliveiraT/teste-vocacional-utfpr)**: full stack vocational test and quiz used at the UTFPR-CM Career Fair (about 2,600 visitors per edition), with an admin dashboard (JWT) and CSV/PDF reports. Next.js, Express.js, Prisma, PostgreSQL, Docker.
 - ⚽ **[MatchUp Sports YES!](https://github.com/gabadias1/matchupsports_yes)**: app for booking sports courts and organizing matches, built in a team of 4. I built the back-end foundation and the auth, chat and match features. Flutter, Express.js, Prisma, PostgreSQL.
 - 🏛 **[Brazilian Bank of AI Solutions for Public Management](https://bancobrasileiro.ia.br/)**: volunteer front-end developer at the Federal Government's AI Innovation Lab (LIIA/Enap). Next.js, TypeScript, Tailwind.
